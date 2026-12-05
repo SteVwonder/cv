@@ -6,7 +6,16 @@
 		{Senior Systems Software Engineer}
 		{}{}
 		{
-			\href{https://www.nvidia.com/en-us/on-demand/session/gtcfall20-a21846/}{MagLev}: Creating infrastructure for autonomous vehicle development
+			\begin{itemize}
+				\item \textbf{\href{https://www.nvidia.com/en-us/on-demand/session/gtcfall20-a21846/}{MagLev Workflows}} --- Built compute and scheduling infrastructure for NVIDIA's autonomous vehicle development platform, spanning roughly 14,500 GPUs and 160,000 CPU cores across three regions.
+				\begin{itemize}
+					\item Led development of MagLev's Slurm scheduling support, including resource sharing and workflow priorities, and helped bring two new compute regions into production.
+					\item Co-Led the migration from dedicated compute pools to shared capacity with Slurm fair-share scheduling. Designed and built the scheduling service and integrated it with NVIDIA's biweekly resource allocation process.
+					\item Improved scheduling, worker provisioning, and production reliability as the fleet grew, reducing queueing and making better use of shared compute capacity.
+				\end{itemize}
+				\item \textbf{Temporal control plane} --- Co-launched a production Temporal control plane in under two months. The launch helped cut ingestion latency from about a day to 20 minutes.
+				\item \textbf{Agentic Foundations} --- Led a six-month, top-priority AV Infrastructure initiative that enabled AI coding agents to run autonomously in approved sandboxes. Shipped a way for service owners to expose existing gRPC APIs as production MCP tools with minimal engineering effort.
+			\end{itemize}
 		}
 	\cventry{2018-2021}
 		{\href{https://www.llnl.gov}{Lawrence Livermore National Laboratory}}
